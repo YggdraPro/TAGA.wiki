@@ -1,4 +1,3 @@
-# Documentation
 Complete documentation with all methods
 
 ___
