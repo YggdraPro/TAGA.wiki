@@ -2,6 +2,8 @@ Complete documentation with all methods
 
 ___
 
+## Content of the documentation
+
 * TAGA.java
 > [.getGameManager()](#getgamemanager)<br />
 > [.getVersion()](#getversion)<br />
