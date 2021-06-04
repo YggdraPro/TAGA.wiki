@@ -2,6 +2,37 @@ Complete documentation with all methods
 
 ___
 
+* TAGA.java
+> [.getGameManager()](#getgamemanager)<br />
+> [.getVersion()](#getversion)<br />
+* GameManager.java
+> [.createGame(World world, String gameName, long timer)](#creategameworld-world-string-gamename-long-timer)<br />
+> [.createGame(World world, String gameName)](#creategameworld-world-string-gamename)<br />
+> [.getGame(String gameName)](#getgamestring-gamename)<br />
+> [.addGame(String name, Game game)](#addgamestring-name-game-game)<br />
+> [.addGame(Game game)](#addgamegame-game-deprecated)<br />
+> [.getGames()](#getgames)<br />
+* Game.java
+> [Game(Plugin plugin, World world, String gameName, long time)](#gameplugin-plugin-world-world-string-gamename-long-time-constructor)<br />
+> [.start()](#start)<br />
+> [.stop(boolean saveWorld)](#stopboolean-saveworld)<br />
+> [.stop(Player winner, Player loser, boolean saveWorld)](#stopplayer-winner-player-loser-boolean-saveworld)<br />
+> [.stop(Player[] winners, Player[] losers, boolean saveWorld)](#stopplayer-winners-player-losers-boolean-saveworld)<br />
+> [.stop(HashSet<Player> winners, HashSet<Player> losers, boolean saveWorld)](#stophashsetplayer-winners-hashsetplayer-losers-boolean-saveworld)<br />
+> [.shutdown(boolean saveWorld)](#shutdownboolean-saveworld)<br />
+> [.runGameTask(@NotNull Runnable task, long delay, long period)](#rungametasknotnull-runnable-task-long-delay-long-period)<br />
+> [.connectPlayer(Player player)](#connectplayerplayer-player)<br />
+> [.disconnectPlayer(Player player)](#disconnectplayerplayer-player)<br />
+> [.getWhenStarted()](#getwhenstarted)<br />
+> [.getPlayers()](#getplayers)<br />
+> [.getTime()](#gettime)<br />
+> [.getGameName()](#getgamename)<br />
+> [.getWorld()](#getworld)<br />
+> [.isLeaveOnKick()](#isleaveonkick)<br />
+> [.setTime(long time)](#settimelong-time)<br />
+> [.setKickOnLeave(boolean kickOnLeave)](#setkickonleaveboolean-kickonleave)<br />
+___
+
 ## TAGA.java
 
 > #### .getGameManager()
