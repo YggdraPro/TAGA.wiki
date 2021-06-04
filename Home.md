@@ -42,3 +42,5 @@ Made by [The Asgard](https://asgrad.fun/) with love 💙
   </dependency>
 </dependencies>  
 ```
+
+# [**Documentation ➡️**](https://github.com/TheAsgard/TAGA/wiki/Documentation)
