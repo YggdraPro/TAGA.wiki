@@ -3,12 +3,18 @@
 API for creating mini-games in minecraft.
 Made by [The Asgard](https://asgrad.fun/) with love 💙 
 
+[latest-version]: v1.1.0
+
 [discord-invite]: https://discord.gg/QXSGvGrzDj
 [discord-shield]: https://discord.com/api/guilds/646285836500860929/widget.png
-[version]: https://img.shields.io/static/v1?label=Version&message=v1.1.0&color=blue
+
+[discord]: https://img.shields.io/badge/Our-discord-blue?style=for-the-badge&logo=discord
+
+[version]: https://img.shields.io/badge/Version-v1.1.0-success?style=for-the-badge&logo=wiki
 [download]: #how-to-use
-[ ![discord-shield][] ][discord-invite]
-[ ![version][] ][download]
+
+[![version][]][download]
+[![discord][]][discord-invite]
 
 ## How to use
 
