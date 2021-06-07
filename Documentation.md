@@ -51,6 +51,10 @@ ___
 > [.isDied()](#isdied)<br />
 > [.setScore(int score)](#setscoreint-score)<br />
 > [.setDied(boolean isDied)](#setdiedboolean-isdied)<br />
+
+> * **GameTask.java**<br />
+> [.cancel()](#cancel)<br />
+> [.getGame()](#getgame-1)<br />
 ___
 
 ## TAGA.java
