@@ -1,16 +1,16 @@
 # The Asgard Game API
 
-API for creating mini-games in minecraft.
+API for creating mini-games in Minecraft.
 Made by [The Asgard](https://asgrad.fun/) with love 💙 
 
-[latest-version]: v1.1.0
+[latest-version]: v1.1.1
 
 [discord-invite]: https://discord.gg/QXSGvGrzDj
 [discord-shield]: https://discord.com/api/guilds/646285836500860929/widget.png
 
 [discord]: https://img.shields.io/badge/Our-discord-blue?style=for-the-badge&logo=discord
 
-[version]: https://img.shields.io/badge/Version-v1.1.0-success?style=for-the-badge&logo=wiki
+[version]: https://img.shields.io/badge/Version-v1.1.1-success?style=for-the-badge&logo=wiki
 [download]: #how-to-use
 
 [![version][]][download]
