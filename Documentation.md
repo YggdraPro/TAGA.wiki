@@ -40,6 +40,9 @@ ___
 > ### .getGameManager()
 > Return: [`GameManager`](#gamemanagerjava)
 
+> ### .getTaskManager()
+> Return: [`TaskManager`](#taskmanagerjava)
+
 > ### .getVersion() `static`
 > Return: `String - Api version`
 
@@ -63,29 +66,28 @@ ___
 > Parameters: <br />
 > > `String gameName` - Name of the game<br />
 
-> ### .addGame(String name, [Game](#gamejava) game)
-> Return: `void`<br />
-> Parameters: <br />
-> > `String name` - Name of the game<br />
-> > `Game game` - The game itself<br />
-
-> ### .addGame([Game](#gamejava) game) `@Deprecated`
-> Return: `void`<br />
-> Parameters: <br />
-> > `Game game` - The game itself<br />
-
-> ### getGames()
+> ### .getGames()
 > Return: `HashMap<String, Game>`<br />
 
-## Game.java
+## TaskManager.java
 
-> ### Game(Plugin plugin, World world, String gameName, long time) `Constructor`
-> Return: [`Game`](#gamejava)<br />
+> ### .createGameTask(@NotNull Runnable task, Game game, long delay, long period)
+> Return: [`GameTask`](#gametaskjava)<br />
 > Parameters: <br />
-> > `Plugin plugin` - A plugin that uses api<br />
-> > `World world` - The world where the game will be<br />
-> > `String gameName` - Name of the game<br />
-> > `long time` - Game time<br />
+> > `@NotNull Runnable task` - What you need to do every period<br />
+> > `Game game` - The game for which the task is being created<br />
+> > `long delay` - Delay after which the task will be executed<br />
+> > `long period` - The period with which the task will be executed<br />
+
+> ### .getTask(Game game)
+> Return: [`GameTask`](#gametaskjava)<br />
+> Parameters: <br />
+> > `Game game` - The game in which the task is completed<br />
+
+> ### .getAllTasks()
+> Return: `HashMap<Game, GameTask>`<br />
+
+## Game.java
 
 > ### .start()
 > Return: `void`<br />
@@ -121,28 +123,49 @@ ___
 > Parameters: <br />
 > > `boolean saveWorld` - Whether to keep the world after stopping the game<br />
 
-> ### .runGameTask(@NotNull Runnable task, long delay, long period)
-> Return: `void`<br />
-> Parameters: <br />
-> > `@NotNull Runnable task` - What you need to do each period<br />
-> > `long delay` - Delay before starting Runnable (In milliseconds)<br />
-> > `long period` - Period, how often the code will be executed (In milliseconds)<br />
-
 > ### .connectPlayer(Player player)
 > Return: `void`<br />
 > Parameters: <br />
 > > `Player player` - The player you want to join the game<br />
 
-> ### .disconnectPlayer(Player player)
+> ### .connectPlayer(Player player, Location location)
 > Return: `void`<br />
 > Parameters: <br />
-> > `Player player` - The player you want to disconnect from the game<br />
+> > `Player player` - The player you want to join the game<br />
+> > `Location location` - The location where the player will have to teleport<br />
+
+> ### .connectPlayer(Player player, double x, double y, double z)
+> Return: `void`<br />
+> Parameters: <br />
+> > `Player player` - The player you want to join the game<br />
+> > `double x` - X coordinate of the location where the player will have to teleport<br />
+> > `double y` - Y coordinate of the location where the player will have to teleport<br />
+> > `double z` - Z coordinate of the location where the player will have to teleport<br />
+
+> ### .disconnectPlayer(GamePlayer player)
+> Return: `void`<br />
+> Parameters: <br />
+> > `GamePlayer player` - The game player you want to disconnect from the game<br />
+
+> ### .disconnectPlayer(GamePlayer player, Location location)
+> Return: `void`<br />
+> Parameters: <br />
+> > `GamePlayer player` - The game player you want to join the game<br />
+> > `Location location` - The location where the player will have to teleport<br />
+
+> ### .disconnectPlayer(GamePlayer player, double x, double y, double z)
+> Return: `void`<br />
+> Parameters: <br />
+> > `GamePlayer player` - The game player you want to join the game<br />
+> > `double x` - X coordinate of the location where the player will have to teleport<br />
+> > `double y` - Y coordinate of the location where the player will have to teleport<br />
+> > `double z` - Z coordinate of the location where the player will have to teleport<br />
 
 > ### .getWhenStarted()
 > Return: `long`<br />
 
 > ### .getPlayers()
-> Return: `HashSet<Player>`<br />
+> Return: `HashMap<Player, GamePlayer>`<br />
 
 > ### .getTime()
 > Return: `long`<br />
@@ -152,6 +175,9 @@ ___
 
 > ### .getWorld()
 > Return: `World`<br />
+
+> ### .getTask()
+> Return: [`GameTask`](#gametaskjava)<br />
 
 > ### .isLeaveOnKick()
 > Return: `boolean`<br />
@@ -165,3 +191,35 @@ ___
 > Return: `void`<br />
 > Parameters: <br />
 > > `boolean kickOnLeave` - Whether to kick the player out of the game when he leaves the server<br />
+
+## GamePlayer.java
+
+> ### .getPlayer()
+> Return: `Player`<br />
+
+> ### .getGame()
+> Return: [`Game`](#gamejava)<br />
+
+> ### .getScore()
+> Return: `int`<br />
+
+> ### .isDied()
+> Return: `boolean`<br />
+
+> ### .setScore(int score)
+> Return: `void`<br />
+> Parameters: <br />
+> > `int score` - Player score<br />
+
+> ### .setDied(boolean isDied)
+> Return: `void`<br />
+> Parameters: <br />
+> > `boolean isDied` - Has the player died<br />
+
+## GameTask.java
+
+> ### .cancel()
+> Return: `void`<br />
+
+> ### .getGame()
+> Return: [`Game`](#gamejava)<br />
