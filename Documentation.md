@@ -4,17 +4,23 @@ ___
 
 ## Content of the documentation
 
-* TAGA.java
+> * **TAGA.java**<br />
 > [.getGameManager()](#getgamemanager)<br />
+> [.getTaskManager()](#gettaskmanager)<br />
 > [.getVersion()](#getversion)<br />
-* GameManager.java
+
+> * **GameManager.java**<br />
 > [.createGame(World world, String gameName, long timer)](#creategameworld-world-string-gamename-long-timer)<br />
 > [.createGame(World world, String gameName)](#creategameworld-world-string-gamename)<br />
 > [.getGame(String gameName)](#getgamestring-gamename)<br />
-> [.addGame(String name, Game game)](#addgamestring-name-game-game)<br />
-> [.addGame(Game game)](#addgamegame-game-deprecated)<br />
 > [.getGames()](#getgames)<br />
-* Game.java
+
+> * **TaskManager.java**<br />
+> [.createGameTask(@NotNull Runnable task, Game game, long delay, long period)](#creategametasknotnull-runnable-task-game-game-long-delay-long-period)<br/>
+> [.getTask(Game game)](#gettaskgame-game)<br/>
+> [.getAllTasks()](#getalltasks)<br/>
+
+> * **Game.java**<br />
 > [Game(Plugin plugin, World world, String gameName, long time)](#gameplugin-plugin-world-world-string-gamename-long-time-constructor)<br />
 > [.start()](#start)<br />
 > [.stop(boolean saveWorld)](#stopboolean-saveworld)<br />
@@ -22,17 +28,29 @@ ___
 > [.stop(Player[] winners, Player[] losers, boolean saveWorld)](#stopplayer-winners-player-losers-boolean-saveworld)<br />
 > [.stop(HashSet<Player> winners, HashSet<Player> losers, boolean saveWorld)](#stophashsetplayer-winners-hashsetplayer-losers-boolean-saveworld)<br />
 > [.shutdown(boolean saveWorld)](#shutdownboolean-saveworld)<br />
-> [.runGameTask(@NotNull Runnable task, long delay, long period)](#rungametasknotnull-runnable-task-long-delay-long-period)<br />
 > [.connectPlayer(Player player)](#connectplayerplayer-player)<br />
-> [.disconnectPlayer(Player player)](#disconnectplayerplayer-player)<br />
+> [.connectPlayer(Player player, Location location)](#connectplayerplayer-player-location-location)<br />
+> [.connectPlayer(Player player, double x, double y, double z)](#connectplayerplayer-player-double-x-double-y-double-z)<br />
+> [.disconnectPlayer(GamePlayer player)](#disconnectplayergameplayer-player)<br />
+> [.disconnectPlayer(GamePlayer player, Location location)](#disconnectplayergameplayer-player-location-location)<br />
+> [.disconnectPlayer(GamePlayer player, double x, double y, double z)](#disconnectplayergameplayer-player-double-x-double-y-double-z)<br />
 > [.getWhenStarted()](#getwhenstarted)<br />
 > [.getPlayers()](#getplayers)<br />
 > [.getTime()](#gettime)<br />
 > [.getGameName()](#getgamename)<br />
 > [.getWorld()](#getworld)<br />
+> [.getTask()](#gettask)<br />
 > [.isLeaveOnKick()](#isleaveonkick)<br />
 > [.setTime(long time)](#settimelong-time)<br />
 > [.setKickOnLeave(boolean kickOnLeave)](#setkickonleaveboolean-kickonleave)<br />
+
+> * **GamePlayer.java**<br />
+> [.getPlayer()](#getplayer)<br />
+> [.getGame()](#getgame)<br />
+> [.getScore()](#getscore)<br />
+> [.isDied()](#isdied)<br />
+> [.setScore(int score)](#setscoreint-score)<br />
+> [.setDied(boolean isDied)](#setdiedboolean-isdied)<br />
 ___
 
 ## TAGA.java
